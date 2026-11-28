@@ -1,0 +1,5 @@
+[mcp_servers.lycorp_ja_text_analysis]
+url = "https://jlp.yahooapis.jp/mcp"
+
+[mcp_servers.lycorp_ja_text_analysis.http_headers]
+User-Agent = "Yahoo AppID: <Client ID>"
