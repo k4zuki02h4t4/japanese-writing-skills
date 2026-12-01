@@ -47,4 +47,4 @@ npm install --save-dev textlint textlint-rule-preset-ai-writing textlint-rule-pr
 
 1. `cognitive-rhythm-writing`（その中で `japanese-tech-writing` も読まれる）
 2. `natural-japanese`
-3. 執筆後に、校正として `textlint-rule-preset-ja-technical-writing`、`textlint-rule-preset-ja-technical-writing`、`lycorp_ja_text_analysis` を使う
+3. 執筆後に、校正として `textlint-rule-preset-ja-technical-writing`、`textlint-rule-preset-ai-writing`、`lycorp_ja_text_analysis` を使う
