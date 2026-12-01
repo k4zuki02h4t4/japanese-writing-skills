@@ -8,7 +8,7 @@ npx skills add k4zuki02h4t4/japanese-writing-skills -g -y -s *
 ```
 
 ```bash
-npm install -g textlint textlint-rule-preset-ai-writing textlint-rule-preset-ja-technical-writing
+npm install -g textlint @textlint-ja/textlint-rule-preset-ai-writing textlint-rule-preset-ja-technical-writing
 ```
 
 ## .textlintrc.json 
